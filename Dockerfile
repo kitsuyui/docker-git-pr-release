@@ -1,4 +1,4 @@
-FROM ruby:3.3.11-alpine@sha256:dc01e7d51e7ec9b9d1b27b80dab38d313b338fce50489e9b0f128b861712b7ef
+FROM ruby:4.0.10-alpine3.24@sha256:9d3416708d4f434a62bf265a865deab75d376cc1d260c71651c9fb8708dbb2e7
 COPY Gemfile /root
 COPY Gemfile.lock /root
 COPY bin/git-pr-release-entrypoint /usr/local/bin/git-pr-release-entrypoint
